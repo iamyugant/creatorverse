@@ -36,4 +36,4 @@ Here's a walkthrough of implemented user stories:
 
 ![Walkthrough]
 
-[Watch Demo Video](https://www.loom.com/share/61777488fdff4a399b0342fb59239fb4)
+[Watch Demo Video](https://www.loom.com/share/286f59173f934c1c9364a857d7a6e0f2)
